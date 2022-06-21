@@ -1,7 +1,3 @@
-# TROP / TROPARION
-#### **Tr**anscribing **O**rthodox **P**salmody / **A**nd **R**endering **I**t **On**line
-
-
 ## Goal
 The Goal of this project is to create a python package (TROP) and a web application (TROPARION) to assist in the transcription of byzantine musical notation into modern western notation and midi. 
 
