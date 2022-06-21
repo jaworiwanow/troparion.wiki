@@ -20,7 +20,7 @@ Please follow the instructions on the respective software product's site.
 music21 and streamlit can be installed by a simple pip, sudo pip or conda install command. 
 #### trop
 You may install trop using 
->pip install git+https://github.com/jaworiwanow/trop
+`pip install git+https://github.com/jaworiwanow/trop`
 
 ### the font
 Please follow the [instructions](https://www.howtogeek.com/192980/how-to-install-remove-and-manage-fonts-on-windows-mac-and-linux/) for your OS. 
@@ -28,9 +28,9 @@ Please follow the [instructions](https://www.howtogeek.com/192980/how-to-install
 ## Setup
 To ensure a smooth communication between Python and musescore, please run the following command in the command line and follow the configuration assistant:
 
->python3 -m music21.configure
+`python3 -m music21.configure`
 
 ## Running troparion
 Open the command promt within the folder containing troparion.py and run the command 
 
->streamlit run troparion.py  
+`streamlit run troparion.py`  
