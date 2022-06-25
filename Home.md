@@ -5,7 +5,7 @@
 
 ## [Tutorials](tutorials)
 ### [Setup](setup)
-### [Use](use)
+### [Use](Use)
 
 
 
