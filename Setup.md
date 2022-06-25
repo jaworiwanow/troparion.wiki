@@ -30,6 +30,8 @@ To ensure a smooth communication between Python and musescore, please run the fo
 
 `python3 -m music21.configure`
 
+And edit the enviornment variable within the troparion.py file to reflect your installation path. 
+
 ## Running troparion
 Open the command promt within the folder containing troparion.py and run the command 
 
