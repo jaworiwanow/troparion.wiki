@@ -36,3 +36,5 @@ And edit the enviornment variable within the troparion.py file to reflect your i
 Open the command promt within the folder containing troparion.py and run the command 
 
 `streamlit run troparion.py`  
+
+Make sure to edit the file beforehand, so that the enviornment variable reflects the installation path you have chosen for MuseScore. 
