@@ -1,5 +1,5 @@
 ## Setting metadata
-Enter the title (and optionally composer) first and confirm your choice through the green plus button.
+Enter the title (and optionally composer) first and confirm your choice through the green checkmark button.
 ![](https://github.com/jaworiwanow/troparion/blob/main/docs/tutorial%201.png)
 
 Next choose the mode and first note thereof and specify if you would like to enter lyrics. 
